@@ -76,6 +76,30 @@ The dataset contains Instagram post-level performance metrics, including:
 - Calculated follower conversion rates.
 - Analyzed the relationship between profile visits and followers gained.
 
+
+## 📊 Data Visualizations
+
+### Distribution of Home Impressions
+
+![Home Impressions](visualizations/home-impressions.png)
+
+### Distribution of Hashtag Impressions
+
+![Hashtag Impressions](visualizations/hashtag-impressions.png)
+
+### Distribution of Explore Impressions
+
+![Explore Impressions](visualizations/explore-impressions.png)
+
+### Instagram Caption Analysis
+
+![Caption Word Cloud](visualizations/caption-wordcloud.png)
+
+### Instagram Hashtag Analysis
+
+![Hashtag Word Cloud](visualizations/hashtag-wordcloud.png)
+
+
 ## 📈 Key Findings
 
 Based on the original notebook's analysis:
