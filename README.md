@@ -1,9 +1,136 @@
-# Instagram Reach Analysis
-- Instagram is one of the most popular social media applications today. People using Instagram professionally are using it for promoting their business, building a portfolio, blogging, and creating various kinds of content. 
 
-# Introduction
-- Instagram is one of the most popular social media applications today. People using Instagram professionally are using it for promoting their business, building a portfolio, blogging, and creating various kinds of content. As Instagram is a popular application used by millions of people with different niches, Instagram keeps changing to make itself better for content creators and users. But as this keeps changing, it affects the reach of our posts which affects us in the long run. So if content creator wants to do well on Instagram in the long run, they have to look at the data of their Instagram reach. That is where the use of Data Science in social media comes in.
+# 📊 Instagram Reach Analysis
 
-- I have been researching Instagram reach for a long time. Every time I post on my Instagram account, I collect data about how successful the post is after a week. This helps to understand how the Instagram algorithm works. If you want to analyze the reach of your Instagram account, you have to collect your data manually because there are some APIs, but they don't work well. Therefore, it is better to collect your Instagram data manually.
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas)
+![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 
-- If you want to learn how to analyze Instagram reach using Python, you can use the data I collected from my Instagram account. You can download the dataset I used to analyze Instagram reach here.
+## 📌 Project Overview
+
+This project explores Instagram reach and audience engagement using Python and data analytics. It analyzes post-level performance metrics to understand how content, hashtags, and audience interactions are associated with impressions and follower growth.
+
+The project demonstrates the application of exploratory data analysis (EDA), statistical analysis, and interactive data visualization to social media marketing.
+
+## 🎯 Business Objectives
+
+- Identify the major sources of Instagram impressions.
+- Analyze the relationship between engagement and post performance.
+- Evaluate hashtag and caption usage.
+- Understand audience engagement patterns.
+- Calculate profile visit-to-follower conversion rates.
+- Generate actionable insights for social media content strategies.
+
+## 🛠️ Tools and Technologies
+
+| Technology | Purpose |
+|---|---|
+| Python | Data analysis and programming |
+| Pandas | Data cleaning and manipulation |
+| NumPy | Numerical computation |
+| Matplotlib | Statistical visualization |
+| Seaborn | Exploratory data analysis |
+| Plotly | Interactive visualizations |
+| WordCloud | Caption and hashtag analysis |
+| Jupyter Notebook | Analysis environment |
+
+## 📂 Dataset Description
+
+The dataset contains Instagram post-level performance metrics, including:
+
+- Impressions
+- Impressions from Home
+- Impressions from Hashtags
+- Impressions from Explore
+- Likes
+- Comments
+- Shares
+- Saves
+- Profile Visits
+- Follows
+- Captions and Hashtags
+
+## 🔍 Project Methodology
+
+### 1. Data Preprocessing
+- Imported the dataset using Pandas.
+- Examined data types and missing values.
+- Removed incomplete observations.
+
+### 2. Exploratory Data Analysis
+- Analyzed impression distributions.
+- Compared different sources of impressions.
+- Examined audience engagement patterns.
+
+### 3. Content Analysis
+- Generated word clouds for captions.
+- Identified frequently used hashtags.
+- Explored content characteristics.
+
+### 4. Statistical Analysis
+- Performed correlation analysis.
+- Examined relationships between engagement and impressions.
+- Created scatter plots with regression trendlines.
+
+### 5. Conversion Rate Analysis
+- Calculated follower conversion rates.
+- Analyzed the relationship between profile visits and followers gained.
+
+## 📈 Key Findings
+
+Based on the original notebook's analysis:
+
+- Approximately 45% of impressions originated from the Home section.
+- Hashtags contributed approximately 33% of impressions.
+- The Explore section contributed approximately 19%.
+- Likes and saves showed positive associations with impressions.
+- Profile visits demonstrated a positive relationship with followers gained.
+- The reported profile visit-to-follower conversion rate was approximately 31%.
+
+These findings describe the analyzed dataset and do not establish causal relationships or reveal Instagram's underlying recommendation algorithm.
+
+## 💡 Business Recommendations
+
+- Monitor engagement metrics to evaluate content performance.
+- Experiment with relevant hashtag strategies.
+- Track profile visits and follower conversion rates.
+- Use historical performance data to inform future content decisions.
+- Validate recommendations through controlled content experiments.
+
+## 📁 Repository Structure
+
+- `instagram-reach-analysis.ipynb` — Analysis and visualizations
+- `README.md` — Project documentation
+
+## 🚀 How to Run
+
+1. Clone or download this repository.
+2. Obtain the Instagram dataset from the original source.
+3. Install the required Python libraries: pandas, numpy, matplotlib, seaborn, plotly, wordcloud, scikit-learn, statsmodels, and notebook.
+4. Update the dataset path in the notebook to match your local file location.
+5. Open the notebook using Jupyter Notebook.
+6. Run the cells sequentially.
+
+## 🎓 Skills Demonstrated
+
+- Data Cleaning
+- Exploratory Data Analysis
+- Statistical Analysis
+- Data Visualization
+- Marketing Analytics
+- Social Media Analytics
+- Business Intelligence
+- Data Storytelling
+
+## 📚 References and Attribution
+
+This is an adapted educational portfolio project based on the following resources:
+
+- [Original Kaggle Notebook](https://www.kaggle.com/code/amirmotefaker/instagram-reach-analysis)
+- [Instagram Reach Analysis Dataset](https://statso.io/instagram-reach-analysis-case-study/)
+
+Credit goes to the original notebook and dataset creators.
+
+---
+
+⭐ If you find this project useful, consider starring the repository.
